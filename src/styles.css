@@ -73,10 +73,9 @@
 /* Time Machine structure and shared chart header corrections */
 .app-shell{overflow:clip}
 html{scroll-padding-top:78px}
-.topbar{height:62px;position:sticky;inset:auto;top:0;display:flex;align-items:center;justify-content:center;z-index:50;padding:0;pointer-events:none;border:0;border-bottom:1px solid rgba(181,202,234,.1);background:linear-gradient(180deg,rgba(8,13,22,.96),rgba(8,13,22,.84));backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
-.nav-links{position:relative;inset:auto;left:auto;top:auto;transform:none;pointer-events:auto}
+.topbar{height:0;position:fixed;inset:0 0 auto;display:block;z-index:50;padding:0;pointer-events:none;border:0;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
 .route-analysis,.route-compare,.route-time-machine,.route-findings{padding-top:0}
-@media(max-width:700px){.topbar{height:60px}.nav-links{position:relative;inset:auto;left:auto;top:auto;transform:none}}
+.route-time-machine{padding-top:24px}
 
 /* Keep chart actions in the title row, never on top of plotted marks */
 .chart-card .card-head{display:flex;align-items:center;flex-wrap:wrap;min-width:0;gap:10px 14px}
@@ -138,7 +137,7 @@ html{scroll-padding-top:78px}
 .globe-topline>div>span:last-child{font:8px var(--mono);letter-spacing:.11em;color:#9eaec1}
 button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #67e8f9;outline-offset:3px}
 @media(max-width:700px){
-  .topbar{height:calc(60px + env(safe-area-inset-top));padding-top:env(safe-area-inset-top)}
+  .topbar{height:0;padding:0}
   .nav-links{top:calc(5px + env(safe-area-inset-top));width:max-content;max-width:calc(100vw - 24px - env(safe-area-inset-left) - env(safe-area-inset-right));padding:3px 4px;overflow-x:auto;scrollbar-width:none}
   .nav-links::-webkit-scrollbar{display:none}
   .nav-links a{width:44px;height:44px;min-width:44px;min-height:44px;justify-content:center;padding:0;border-radius:50%;scroll-snap-align:center}
